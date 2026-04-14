@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft Yahei", sans-serif;
+        }
+
+        .resume-container {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background-color: #f5f5f5;
+        }
+
+        .resume-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 800px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .avatar-box {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 20px;
+            overflow: hidden;
+            border-radius: 50%;
+        }
+
+        .avatar {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: opacity 0.3s ease;
+        }
+
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background-color: rgba(0,0,0,0.7);
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        .avatar-box:hover .avatar {
+            opacity: 0.5;
+        }
+        .avatar-box:hover .play-btn {
+            display: flex;
+        }
+
+        .resume-title {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .info-item {
+            font-size: 16px;
+            line-height: 2;
+            color: #555;
+            margin-left: 20px;
+        }
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 20px 0 10px;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 5px;
+        }
+
+        .fixed-ad {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 200px;
+            height: 250px;
+            background-color: #fff;
+            border: 2px solid #e74c3c;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            cursor: pointer;
+        }
+        .ad-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #e74c3c;
+            margin-bottom: 10px;
+        }
+        .ad-content {
+            font-size: 14px;
+            color: #666;
+            text-align: center;
+            padding: 0 10px;
+        }
+        .ad-close {
+            position: absolute;
+            top: 5px;
+            right: 10px;
+            font-size: 18px;
+            color: #999;
+            cursor: pointer;
+        }
+        .ad-close:hover {
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <div class="resume-content">
+            <div class="avatar-box">
+                <img src="下载 (3).webp" alt="个人相片" class="avatar">
+                <div class="play-btn">▶</div>
+            </div>
+
+            <h1 class="resume-title">个人简历</h1>
+
+            <div class="info-section">
+                <div class="section-title">基本信息</div>
+                <p class="info-item">姓名：孙宗硕</p>
+                <p class="info-item">学号：202405851103</p>
+                <p class="info-item">专业：计算机科学与技术</p>
+                <p class="info-item">邮箱：example@xxx.com</p>
+            </div>
+
+            <div class="info-section">
+                <div class="section-title">教育经历</div>
+                <p class="info-item">2024.09-至今 烟台理工学院 计算机科学与技术学院</p>
+            </div>
+
+            <div class="info-section">
+                <div class="section-title">技能特长</div>
+                <p class="info-item">熟练掌握HTML、CSS、JavaScript基础</p>
+                <p class="info-item">熟悉Java、Spring Boot等后端技术</p>
+      </div>
+         </div>
+     </div>
+     <div class="fixed-ad">
+         <span class="ad-close">×</span>
+         <div class="ad-title">限时优惠</div>
+         <div class="ad-content">
+             前端开发实战课程<br>
+             零基础入门到就业<br>
+             点击立即报名！
+         </div>
+     </div>
+     <script>
+         document.querySelector('.ad-close').addEventListener('click', function() {
+             document.querySelector('.fixed-ad').style.display = 'none';
+         });
+     </script>
+ </body>
+ </html>
